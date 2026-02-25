@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Denis Taranenko",
+  "classifications": [
+    "Web",
+    "Clean Architecture Project",
+    "API",
+    "Microservice"
+  ],
+  "identity": "tdenis.cleanarchitecture.template",
+  "name": "Clean Architecture Project",
+  "description": "Микросервис с Clean Architecture. Author: Denis Taranenko (GitHub: @HighShaggy)",
+  "shortName": "Capi",
+  "sourceName": "Capi",
+  "preferNameDirectory": true,
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
